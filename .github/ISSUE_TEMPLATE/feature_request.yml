@@ -1,0 +1,10 @@
+name: Feature request
+description: Suggest an improvement
+body:
+  - type: textarea
+    id: request
+    attributes:
+      label: Problem and proposed solution
+      description: Describe the workflow, engine, and expected result.
+    validations:
+      required: true

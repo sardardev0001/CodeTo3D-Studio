@@ -1,0 +1,2 @@
+# Engineering guidelines
+Code-first, local-first, Windows-first. Keep the frontend independent of native engine binaries. Use Python service adapters, explicit build approval and immutable per-build source snapshots. Do not run code from untrusted projects. Local API response shape: success, message, data, error, meta. Add regression tests for behavior changes. Never mark a dependency, engine, packaging or security gate passed without actual execution. The original private engineering toolkit is not included in the public repository.

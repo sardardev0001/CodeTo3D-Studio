@@ -1,0 +1,2 @@
+# Architecture
+`src/codeto3d/api.py` HTTP boundary; `core.py` file projects/jobs/version history/adapter dispatch; `geometry.py` deterministic native meshes/GLB/OBJ; `engine_scripts/` engine runtimes; `ai.py` provider; `mcp_server.py` optional read-only; `web/` offline UI; `apps/studio/` optional Next; `apps/desktop/` optional Electron. See ../adr/0001-local-first.md. Successful builds have an immutable build folder and result metadata. No automatic destructive cleanup.

@@ -1,0 +1,17 @@
+name: Bug report
+description: Report a reproducible issue
+body:
+  - type: textarea
+    id: environment
+    attributes:
+      label: Version and environment
+      description: OS, Python, engine/version, dashboard type
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce, expected and actual result
+      description: Use a minimal trusted script and remove private information from logs.
+    validations:
+      required: true
